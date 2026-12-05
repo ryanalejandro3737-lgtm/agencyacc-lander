@@ -4,4 +4,11 @@
       "runtime": "vercel-php@0.8.0"
     }
   }
+  "redirects": [
+    {
+      "source": "/learn-more",
+      "destination": "https://www.trycora.shop/api/index.php",
+      "permanent": false
+    }
+  ]
 }
