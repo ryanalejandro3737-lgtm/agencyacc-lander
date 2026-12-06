@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cora | Strawberry Gummies</title>
+<meta name="robots" content="noindex">
+
+<!-- META PIXELS (great pixel + agency pixel) -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}
+(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '3424506661042235');
+fbq('init', '1304623611849144');
+fbq('track', 'PageView');
+fbq('track', 'ViewContent');
+</script>
+<noscript>
+<img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=3424506661042235&ev=PageView&noscript=1"/>
+<img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1304623611849144&ev=PageView&noscript=1"/>
+</noscript>
+<!-- END META PIXELS -->
+
+<!-- TikTok Pixel Code Start -->
+<script>
+!function (w, d, t) {
+  w.TiktokAnalyticsObject=t;var ttq=w[t]=w[t]||[];ttq.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie","holdConsent","revokeConsent","grantConsent"],ttq.setAndDefer=function(t,e){t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}};for(var i=0;i<ttq.methods.length;i++)ttq.setAndDefer(ttq,ttq.methods[i]);ttq.instance=function(t){for(
+var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n]);return e},ttq.load=function(e,n){var r="https://analytics.tiktok.com/i18n/pixel/events.js",o=n&&n.partner;ttq._i=ttq._i||{},ttq._i[e]=[],ttq._i[e]._u=r,ttq._t=ttq._t||{},ttq._t[e]=+new Date,ttq._o=ttq._o||{},ttq._o[e]=n||{};n=document.createElement("script")
+;n.type="text/javascript",n.async=!0,n.src=r+"?sdkid="+e+"&lib="+t;e=document.getElementsByTagName("script")[0];e.parentNode.insertBefore(n,e)};
+  ttq.load('DAB3Q0JC77UES974BGR0');
+  ttq.page();
+}(window, document, 'ttq');
+</script>
+<!-- TikTok Pixel Code End -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+--green-50:#66DE3B; --green-70:#3D951E; --dark:#1a1f1a; --dark-soft:#252A23;
+--ink:#141613; --ink-mid:#3D463A; --ink-soft:#6E7E68; --border:#D7DCD5;
+--paper:#FAFAF9; --paper-warm:#F2F3F1; --white:#FFFFFF;
+--r-sm:6px; --r-md:10px; --r-lg:20px; --max:1060px; --narrow:720px;
+}
+html { scroll-behavior: smooth; }
+body { font-family:'Inter',sans-serif; background:var(--paper); color:var(--ink); line-height:1.6; padding-bottom:80px; }
+h1,h2,h3,h4,h5 { font-family:'Montserrat',sans-serif; }
+img { max-width:100%; display:block; }
+a { text-decoration:none; color:inherit; }
+
+/* NAV */
+.nav { position:sticky; top:0; z-index:100; background:var(--white); border-bottom:1px solid var(--border); padding:14px 24px; display:flex; justify-content:space-between; align-items:center; }
+.nav img { height:32px; }
+.nav-cta { background:var(--green-50); color:var(--ink); font-family:'Montserrat',sans-serif; font-weight:700; font-size:14px; padding:10px 20px; border-radius:var(--r-sm); transition:background .2s; }
+.nav-cta:hover { background:var(--ink); color:var(--white); }
+
+/* HERO */
+.hero { background:var(--white); padding:64px 24px 56px; }
+.hero-inner { max-width:var(--max); margin:0 auto; display:grid; grid-template-columns:1fr 1fr; gap:56px; align-items:center; }
+.hero-eyebrow { font-size:13px; font-weight:700; color:var(--green-70); letter-spacing:.06em; margin-bottom:16px; text-transform:uppercase; }
+.hero h1 { font-size:44px; font-weight:900; line-height:1.08; letter-spacing:-.02em; margin-bottom:16px; }
+.hero h1 em { font-style:normal; color:var(--green-70); }
+.hero-sub { font-size:17px; color:var(--ink-mid); margin-bottom:24px; }
+.hero-bullets { list-style:none; display:flex; flex-direction:column; gap:10px; margin-bottom:32px; }
+.hero-bullets li { display:flex; align-items:center; gap:10px; font-size:15px; font-weight:600; color:var(--ink-mid); }
+.hero-bullets li::before { content:''; width:8px; height:8px; border-radius:50%; background:var(--green-50); flex-shrink:0; }
+.cta { display:block; background:var(--green-50); color:var(--ink); font-family:'Montserrat',sans-serif; font-weight:800; font-size:17px; padding:18px 44px; border-radius:var(--r-sm); transition:background .2s; margin-bottom:14px; text-align:center; }
+.cta:hover { background:var(--ink); color:var(--white); }
+.guarantee { font-size:13px; color:var(--ink-soft); text-align:center; }
+.hero-image img { border-radius:var(--r-lg); width:100%; }
+
+/* MARQUEE */
+.marquee { background:var(--dark-soft); overflow:hidden; padding:16px 0; white-space:nowrap; }
+.marquee-inner { display:inline-flex; gap:56px; animation:marquee 22s linear infinite; }
+.marquee-item { display:inline-flex; align-items:center; gap:10px; color:#ADE698; font-size:13px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; }
+.mdot { width:5px; height:5px; border-radius:50%; background:#ADE698; flex-shrink:0; }
+@keyframes marquee { from { transform:translateX(0); } to { transform:translateX(-50%); } }
+
+/* SECTIONS */
+.section { padding:72px 24px; }
+.section-inner { max-width:var(--max); margin:0 auto; }
+.section-narrow { max-width:var(--narrow); margin:0 auto; }
+.section-warm { background:var(--paper-warm); }
+.eyebrow { font-size:11px; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--green-70); margin-bottom:12px; }
+.section-title { font-size:34px; font-weight:800; line-height:1.15; letter-spacing:-.02em; margin-bottom:40px; }
+
+/* WHY */
+.why-layout { display:grid; grid-template-columns:1fr 1fr; gap:64px; align-items:start; }
+.why-item { display:flex; gap:20px; align-items:flex-start; padding:22px 0; border-bottom:1px solid var(--border); }
+.why-item:first-child { padding-top:0; }
+.why-item:last-child { border-bottom:none; }
+.why-num { font-family:'Montserrat',sans-serif; font-size:28px; font-weight:900; color:var(--green-50); line-height:1; min-width:36px; padding-top:2px; flex-shrink:0; }
+.why-copy h4 { font-size:16px; font-weight:700; margin-bottom:6px; }
+.why-copy p { font-size:14px; color:var(--ink-soft); line-height:1.6; }
+.why-image-col { position:sticky; top:80px; }
+.why-image-col img { width:100%; border-radius:var(--r-lg); object-fit:cover; }
+.why-cta-wrap { margin-top:32px; }
+
+/* HONEST STRIP */
+.honest { background:var(--green-70); padding:36px 24px; text-align:center; }
+.honest p { max-width:760px; margin:0 auto; font-family:'Montserrat',sans-serif; font-size:20px; font-weight:800; color:#fff; line-height:1.4; }
+.honest span { display:block; margin-top:8px; font-family:'Inter',sans-serif; font-size:15px; font-weight:500; color:rgba(255,255,255,.85); }
+
+/* STEPS */
+.steps { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+.step { background:var(--white); border:1px solid var(--border); border-radius:var(--r-md); padding:28px 24px; }
+.step-num { font-family:'Montserrat',sans-serif; font-size:13px; font-weight:800; color:var(--green-70); letter-spacing:.1em; margin-bottom:10px; }
+.step h3 { font-size:17px; font-weight:800; margin-bottom:8px; }
+.step p { font-size:14px; color:var(--ink-soft); }
+
+/* FAQ */
+.faq-list { border:1px solid var(--border); border-radius:var(--r-md); overflow:hidden; }
+.faq-item { border-bottom:1px solid var(--border); }
+.faq-item:last-child { border-bottom:none; }
+.faq-q { width:100%; background:var(--white); border:none; padding:20px 24px; text-align:left; cursor:pointer; display:flex; justify-content:space-between; align-items:center; gap:16px; font-family:'Inter',sans-serif; font-size:15px; font-weight:600; color:var(--ink); }
+.faq-q:hover { background:var(--paper-warm); }
+.faq-icon { flex-shrink:0; width:22px; height:22px; border-radius:50%; border:1.5px solid var(--border); display:flex; align-items:center; justify-content:center; font-size:16px; color:var(--ink-soft); transition:transform .2s; }
+.faq-item.open .faq-icon { transform:rotate(45deg); }
+.faq-a { max-height:0; overflow:hidden; transition:max-height .3s ease; }
+.faq-item.open .faq-a { max-height:320px; }
+.faq-a-inner { padding:0 24px 20px; font-size:15px; color:var(--ink-mid); line-height:1.7; }
+
+/* FINAL */
+.final-section { background:var(--white); padding:80px 24px; }
+.final-inner { max-width:var(--max); margin:0 auto; display:grid; grid-template-columns:1fr 1fr; gap:40px; align-items:center; }
+.final-image img { width:100%; border-radius:var(--r-lg); object-fit:cover; }
+.final-title { font-family:'Montserrat',sans-serif; font-size:36px; font-weight:900; line-height:1.1; margin-bottom:16px; }
+.final-body { font-size:16px; color:var(--ink-mid); line-height:1.7; margin-bottom:32px; }
+
+/* FOOTER */
+.footer { background:var(--dark); padding:40px 24px; text-align:center; }
+.footer img { height:30px; width:auto; margin:0 auto 16px; }
+.footer p { font-size:13px; color:rgba(255,255,255,.45); line-height:1.6; max-width:640px; margin:0 auto; }
+.footer a { color:rgba(255,255,255,.55); }
+.footer .disc { margin-top:18px; font-size:11px; color:rgba(255,255,255,.3); line-height:1.7; }
+
+/* STICKY */
+.sticky-bar { position:fixed; bottom:0; left:0; right:0; background:var(--white); border-top:1px solid var(--border); padding:12px 24px; display:flex; justify-content:space-between; align-items:center; gap:16px; z-index:200; transform:translateY(100%); transition:transform .3s; }
+.sticky-bar.visible { transform:translateY(0); }
+.sticky-left { display:flex; align-items:center; gap:12px; }
+.sticky-thumb { width:44px; height:44px; border-radius:8px; object-fit:cover; border:1px solid var(--border); }
+.sticky-name { font-weight:700; font-size:14px; }
+.sticky-sub { font-size:13px; color:var(--green-70); font-weight:600; }
+.sticky-btn { background:var(--green-50); color:var(--ink); font-family:'Montserrat',sans-serif; font-weight:800; font-size:14px; padding:12px 24px; border-radius:var(--r-sm); white-space:nowrap; flex-shrink:0; }
+
+@media (max-width:768px) {
+.hero { padding:36px 16px 44px; }
+.hero-inner { grid-template-columns:1fr; gap:24px; }
+.hero h1 { font-size:32px; }
+.hero-image { order:-1; }
+.hero-image img { max-height:320px; object-fit:contain; margin:0 auto; }
+.why-layout { grid-template-columns:1fr; gap:32px; }
+.why-image-col { position:static; order:-1; }
+.steps { grid-template-columns:1fr; }
+.final-inner { grid-template-columns:1fr; }
+.final-image { order:-1; }
+.section { padding:48px 16px; }
+.section-title { font-size:26px; }
+.final-title { font-size:28px; }
+.nav-cta { display:none; }
+.sticky-sub { display:none; }
+}
+</style>
+<script>
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav">
+  <img src="https://www.coragummies.com/images/CoraLogo.webp" alt="Cora">
+  <a href="https://www.coragummies.com/products/gummies" class="nav-cta go">See Cora &rarr;</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-copy">
+      <div class="hero-eyebrow">From the island of Bali</div>
+      <h1>All good things come to an end. <em>Here's the next best thing.</em></h1>
+      <p class="hero-sub">A real strawberry gummy, made from a flower grown in Bali. Simple, clean, and lab tested every batch.</p>
+      <ul class="hero-bullets">
+        <li>Real strawberry flavor</li>
+        <li>Third-party lab tested, every batch</li>
+        <li>Made in the USA in a cGMP facility</li>
+      </ul>
+      <a href="https://www.coragummies.com/products/gummies" class="cta go">See the Gummies &rarr;</a>
+      <p class="guarantee">30-Day Money-Back Guarantee</p>
+    </div>
+    <div class="hero-image">
+      <img src="https://www.coragummies.com/images/alkaloid_gummy.png" alt="Cora strawberry gummies">
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee">
+  <div class="marquee-inner">
+    <span class="marquee-item"><span class="mdot"></span>Real strawberry flavor</span>
+    <span class="marquee-item"><span class="mdot"></span>Lab tested every batch</span>
+    <span class="marquee-item"><span class="mdot"></span>No artificial dyes</span>
+    <span class="marquee-item"><span class="mdot"></span>No fillers, no gelatin</span>
+    <span class="marquee-item"><span class="mdot"></span>Made in USA, cGMP facility</span>
+    <span class="marquee-item"><span class="mdot"></span>30-day guarantee</span>
+    <span class="marquee-item"><span class="mdot"></span>Real strawberry flavor</span>
+    <span class="marquee-item"><span class="mdot"></span>Lab tested every batch</span>
+    <span class="marquee-item"><span class="mdot"></span>No artificial dyes</span>
+    <span class="marquee-item"><span class="mdot"></span>No fillers, no gelatin</span>
+    <span class="marquee-item"><span class="mdot"></span>Made in USA, cGMP facility</span>
+    <span class="marquee-item"><span class="mdot"></span>30-day guarantee</span>
+  </div>
+</div>
+
+<!-- HONEST STRIP -->
+<div class="honest">
+  <p>It's not the same thing. We won't pretend it is.
+  <span>But a lot of people say it's the closest thing they've found. That's why they're switching.</span></p>
+</div>
+
+<!-- WHY CORA -->
+<section class="section">
+  <div class="section-inner">
+    <p class="eyebrow">Why people pick Cora</p>
+    <h2 class="section-title">Made the way it should be.</h2>
+    <div class="why-layout">
+      <div>
+        <div class="why-item">
+          <div class="why-num">1.</div>
+          <div class="why-copy">
+            <h4>It tastes like real strawberry</h4>
+            <p>No chalky powder and no mixing. Just a gummy you'll actually look forward to.</p>
+          </div>
+        </div>
+        <div class="why-item">
+          <div class="why-num">2.</div>
+          <div class="why-copy">
+            <h4>The same every time</h4>
+            <p>Every gummy is measured to the same amount, so you always know what you're getting.</p>
+          </div>
+        </div>
+        <div class="why-item">
+          <div class="why-num">3.</div>
+          <div class="why-copy">
+            <h4>Lab tested, and we show you</h4>
+            <p>Every batch goes to an independent lab. The results are published for anyone to read.</p>
+          </div>
+        </div>
+        <div class="why-item">
+          <div class="why-num">4.</div>
+          <div class="why-copy">
+            <h4>Clean ingredients</h4>
+            <p>No artificial dyes, no artificial flavors, no fillers and no gelatin.</p>
+          </div>
+        </div>
+        <div class="why-item">
+          <div class="why-num">5.</div>
+          <div class="why-copy">
+            <h4>Made in the USA</h4>
+            <p>Produced in a cGMP certified facility and shipped from Florida.</p>
+          </div>
+        </div>
+        <div class="why-cta-wrap">
+          <a href="https://www.coragummies.com/products/gummies" class="cta go">See the Gummies &rarr;</a>
+          <p class="guarantee">30-Day Money-Back Guarantee</p>
+        </div>
+      </div>
+      <div class="why-image-col">
+        <img src="https://www.coragummies.com/images/Pinching_Orange_Gummy_800x800.webp" alt="Cora gummy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="section section-warm">
+  <div class="section-inner">
+    <p class="eyebrow">Simple</p>
+    <h2 class="section-title">How it works.</h2>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">STEP 1</div>
+        <h3>Pick your pack</h3>
+        <p>Each pouch has 10 strawberry gummies. Orders ship right to your door.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">STEP 2</div>
+        <h3>Start with half</h3>
+        <p>The serving size is half a gummy. Most people notice it in about 25 to 35 minutes.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">STEP 3</div>
+        <h3>Try it risk free</h3>
+        <p>Not for you? You're covered by our 30-day money-back guarantee.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section">
+  <div class="section-narrow">
+    <p class="eyebrow">Got questions?</p>
+    <h2 class="section-title">We've got answers.</h2>
+    <div class="faq-list">
+      <div class="faq-item open">
+        <button class="faq-q">What is Cora? <span class="faq-icon">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">Cora is a strawberry gummy made with an extract from a flower grown in Bali. Each gummy is made in the USA and lab tested every batch.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Is it the same as what I used before? <span class="faq-icon">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">No, and we won't pretend it is. Cora is its own product. A lot of people who are switching tell us it's the closest thing they've found, and that it's a lot easier to take.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Where do you ship? <span class="faq-icon">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">We can't ship to Alabama, Arkansas, Indiana, Rhode Island, Vermont, Wisconsin, or San Diego County (CA).</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">How do I know what's in it? <span class="faq-icon">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">Every batch is tested by an independent lab, and the full results are published at <a href="https://www.coragummies.com/lab-results" style="color:var(--green-70);font-weight:600;">coragummies.com/lab-results</a>.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">How much should I take? <span class="faq-icon">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">Start with half a gummy and wait at least 35 minutes before taking more. Don't take more than 2 gummies in 24 hours. If you use it regularly, take a day or two off each week.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">What if I don't like it? <span class="faq-icon">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">Email us within 30 days at support@coragummies.com and we'll make it right with our money-back guarantee.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final-section">
+  <div class="final-inner">
+    <div class="final-image">
+      <img src="https://www.coragummies.com/images/StudioGummies_Held_Blue_Shirt.png" alt="Cora gummies">
+    </div>
+    <div>
+      <h2 class="final-title">The next best thing is a gummy.</h2>
+      <p class="final-body">Real strawberry flavor. Made from a flower grown in Bali. Lab tested every batch. See why so many people are switching.</p>
+      <a href="https://www.coragummies.com/products/gummies" class="cta go">See the Gummies &rarr;</a>
+      <p class="guarantee">30-Day Money-Back Guarantee</p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <img src="https://www.coragummies.com/images/CoraLogo.webp" alt="Cora">
+  <p>Strawberry gummies. Lab tested every batch. Made in the USA.</p>
+  <p style="margin-top:12px;">Questions? <a href="mailto:support@coragummies.com">support@coragummies.com</a></p>
+  <p style="margin-top:16px;">
+    <a href="https://www.coragummies.com/terms-of-service" style="font-size:12px;margin-right:16px;">Terms of Service</a>
+    <a href="https://www.coragummies.com/privacy-policy" style="font-size:12px;margin-right:16px;">Privacy Policy</a>
+    <a href="https://www.coragummies.com/lab-results" style="font-size:12px;">Lab Results</a>
+  </p>
+  <p style="margin-top:12px;font-size:12px;">&copy; 2026 Cora. All rights reserved.</p>
+</footer>
+
+<!-- STICKY BAR -->
+<div class="sticky-bar" id="sticky-bar">
+  <div class="sticky-left">
+    <img class="sticky-thumb" src="https://www.coragummies.com/images/alkaloid_gummy.png" alt="Cora">
+    <div>
+      <div class="sticky-name">Cora Strawberry Gummies</div>
+      <div class="sticky-sub">30-day money-back guarantee</div>
+    </div>
+  </div>
+  <a href="https://www.coragummies.com/products/gummies" class="sticky-btn go">See Cora &rarr;</a>
+</div>
+
+<script>
+  // Carry fbclid + UTMs to the product page, and track button clicks
+  (function () {
+    var keep = new URLSearchParams();
+    new URLSearchParams(location.search).forEach(function (v, k) {
+      if (k === 'fbclid' || k === 'ttclid' || k.indexOf('utm_') === 0) keep.set(k, v);
+    });
+    var qs = keep.toString();
+    document.querySelectorAll('a.go').forEach(function (a) {
+      if (qs) a.href = a.href + (a.href.indexOf('?') > -1 ? '&' : '?') + qs;
+      a.addEventListener('click', function () {
+        try { if (window.fbq) fbq('trackCustom', 'LanderClick'); } catch (e) {}
+      });
+    });
+  })();
+
+  // Sticky bar
+  (function () {
+    var bar = document.getElementById('sticky-bar');
+    var obs = new IntersectionObserver(function (entries) {
+      bar.classList.toggle('visible', !entries[0].isIntersecting);
+    }, { threshold: 0 });
+    obs.observe(document.querySelector('.hero'));
+  })();
+
+  // FAQ
+  document.querySelectorAll('.faq-q').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var item = btn.closest('.faq-item');
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function (i) { i.classList.remove('open'); });
+      if (!isOpen) item.classList.add('open');
+    });
+  });
+</script>
+</body>
+</html>
